@@ -1,3 +1,9 @@
+## 2026-12-24, Version 0.7.2 (Stable), @dalglishdhandaHO
+
+### Changed
+
+- Updated dependencies and resolving vulnerabilities
+
 ## 2026-08-19, Version 0.7.1 (Stable), @nzorba
 
 ### Changed
